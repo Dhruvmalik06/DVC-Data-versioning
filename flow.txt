@@ -1,0 +1,26 @@
+firstly create a git repo and clone it in local
+create code.py and padd code to it .(it wi save a csv file to a new "data" folder)
+Do a git add -commit-push before initializing dvc
+pip install dvc
+now init the "python -m dvc init" (creates the .dvcignore, .dvc)
+now do "mkdir s3"(creates a new s3 directory)
+now we do "python -m dvc remote add -d myremote S3"
+next"python -m dvc add data/", after putting this following line into the terminal it will show you the error but you need to only follow these two commands to execute the following code.
+
+#thius is for the chaching the data and then release the new data 
+
+-> git rm -r --cached 'data' 
+
+# this helps to actullay committing the data and stop tracking the actual data 
+
+-> git commit -m "stop tracking data" 
+
+after executing these commands , now run the same exact commands ran before "python -m dvc add data/"
+
+in full summary of it lets do the thing here
+
+after "python -m dvc  add data/"
+      now it will ask to do: ("git rm -r --cached "data" and "git commit -m "stop tracking data"")
+      because initially we were tracking data/ folder from git so now we remove it for dvc to handle.
+again we do "python -m dvc add data/" (creates data.dvc) then "git add .gitignore data.dvc"
+
