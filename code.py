@@ -8,6 +8,10 @@ data = {"Name": ['Alice', 'Bob', 'Charlie'],
 
 df = pd.DataFrame(data)
 
+#adding a new row to df for v2
+new_row_loc = {"Name": 'Ronnie', "Age": 20, "City": 'City1'}
+df.loc[len(df.index)] = new_row_loc
+
 data_dir = 'data'
 os.makedirs(data_dir, exist_ok = True)
 

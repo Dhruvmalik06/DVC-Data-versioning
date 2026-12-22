@@ -25,3 +25,5 @@ after "python -m dvc  add data/"
 again we do "python -m dvc add data/" (creates data.dvc) then "git add .gitignore data.dvc"
 
 now "dvc commit" and then"dvc push"
+now make changes to code.py to appned a new row in data check changes via "dvc status"
+again  making this command --"python -m dvc commit" and then "python -m dvc push"
