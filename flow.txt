@@ -24,3 +24,4 @@ after "python -m dvc  add data/"
       because initially we were tracking data/ folder from git so now we remove it for dvc to handle.
 again we do "python -m dvc add data/" (creates data.dvc) then "git add .gitignore data.dvc"
 
+now "dvc commit" and then"dvc push"
