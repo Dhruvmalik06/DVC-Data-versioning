@@ -12,6 +12,10 @@ df = pd.DataFrame(data)
 new_row_loc = {"Name": 'Ronnie', "Age": 20, "City": 'City1'}
 df.loc[len(df.index)] = new_row_loc
 
+# adding the another row to df
+new_row_loc2 = {"Name" : 'Dhruv', "Age": 30, "city": 'Manglore'}
+df.loc[len(df.index)] = new_row_loc2
+
 data_dir = 'data'
 os.makedirs(data_dir, exist_ok = True)
 
