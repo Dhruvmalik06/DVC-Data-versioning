@@ -27,3 +27,6 @@ again we do "python -m dvc add data/" (creates data.dvc) then "git add .gitignor
 now "dvc commit" and then"dvc push"
 now make changes to code.py to appned a new row in data check changes via "dvc status"
 again  making this command --"python -m dvc commit" and then "python -m dvc push"
+then again add--commit-push(saving the v2 of our data at this point)
+checking dvc/git status, everything should be upto Data
+now repeat step 28-30 for v3 of data
