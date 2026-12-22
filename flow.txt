@@ -30,3 +30,8 @@ again  making this command --"python -m dvc commit" and then "python -m dvc push
 then again add--commit-push(saving the v2 of our data at this point)
 checking dvc/git status, everything should be upto Data
 now repeat step 28-30 for v3 of data
+
+
+git log --oneline
+git checkout <hash> - git checkout master/main
+dvc pull
